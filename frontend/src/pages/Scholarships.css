@@ -1,0 +1,42 @@
+.scholarships-page {
+  background: #f7fafd;
+  min-height: 100vh;
+  padding-bottom: 2rem;
+}
+.scholarships-header {
+  background: linear-gradient(90deg, #43a047 0%, #1976d2 100%);
+  color: #fff;
+  padding: 3rem 1rem 2rem 1rem;
+  text-align: center;
+}
+.scholarships-header h2 {
+  font-size: 2.2rem;
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+}
+.scholarships-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 2.5rem 0 0 0;
+  gap: 2rem;
+}
+.scholarship-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+  padding: 1.5rem 2rem;
+  min-width: 270px;
+  max-width: 350px;
+  text-align: left;
+}
+.scholarship-card h3 {
+  color: #43a047;
+  margin-bottom: 0.7rem;
+}
+.scholarships-loading, .scholarships-empty {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #888;
+  margin-top: 2rem;
+}
